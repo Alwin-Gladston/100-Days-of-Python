@@ -1,0 +1,7 @@
+print("--------------------")
+print("     MY PROFILE")
+print("--------------------")
+print("Name: Alwin")
+print("Course: B.Tech")
+print("Learning: Python")
+print("--------------------")

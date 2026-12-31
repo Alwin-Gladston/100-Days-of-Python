@@ -1,0 +1,6 @@
+print("Hey i am a good boy \n and this viewer is a good boy/girl")
+print("hey this is \"someone who came from\" over there")
+print("hey this is \'someone who came from\' over there")
+print("hey",6,7,sep="~`")
+print(end="007")
+print("hey you over there")

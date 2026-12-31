@@ -1,0 +1,8 @@
+print("====================")
+print("     CALCULATOR")
+print("====================")
+print("Addition:", 20+10)
+print("Subtraction:",20-10)
+print("Multiplication:",20*10)
+print("Division:",20/10)
+print("====================")

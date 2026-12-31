@@ -1,0 +1,8 @@
+print("====================")
+print("     FOOD MENU")
+print("====================")
+print("Burger       Rs. 120")
+print("Pizza        Rs. 250")
+print("Pasta        Rs. 180")
+print("Coke         Rs. 60")
+print("====================")

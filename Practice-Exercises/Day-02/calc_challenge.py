@@ -1,0 +1,5 @@
+print(25 + 15)
+print(50 - 23)
+print(12 * 7)
+print(144 / 12)
+print(10 + 5 * 2)

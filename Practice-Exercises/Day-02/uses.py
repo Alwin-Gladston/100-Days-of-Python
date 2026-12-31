@@ -1,0 +1,6 @@
+print("Python can be used for:")
+print("Web Development")
+print("Automation")
+print("Data Science")
+print("Artificial Intelligence")
+print("Game Development")

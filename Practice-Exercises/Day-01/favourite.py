@@ -1,0 +1,5 @@
+print("My favourite game is Minecraft.")
+print("My favourite food is Pizza.")
+print("My favourite colour is Blue.")
+print("My favourite movie is Intersteller.")
+print("My favourite language is Python.")
