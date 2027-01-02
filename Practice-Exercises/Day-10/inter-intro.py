@@ -1,0 +1,5 @@
+name=input("Enter your name:") 
+age=input("Enter your age:") 
+course=input("Enter your course:") 
+city=input("Enter your city:")
+print("===== PROFILE =====\nName:",name,"\nAge:",age,"\nCourse:",course,"\nCity:",city,"\n===================")
