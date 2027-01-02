@@ -1,0 +1,11 @@
+player_health=150
+enemy_attack=37
+armor=12
+healing_potion=25
+actual_damage=enemy_attack-armor
+print("Starting Health=",player_health)
+print("Damage recieved=",actual_damage)
+player_health=player_health-actual_damage
+print("Health after attack=",player_health)
+player_health=player_health+healing_potion
+print("Health after potion=",player_health)
