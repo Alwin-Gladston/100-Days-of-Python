@@ -1,0 +1,11 @@
+the methods of typecasting are
+int()
+float()
+str()
+ord()
+hex()
+oct()
+tuple()
+set()
+list()
+dict()
